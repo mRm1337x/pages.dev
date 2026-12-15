@@ -46,7 +46,7 @@
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-demi-webfont.woff2">
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-regular-webfont.woff2">
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-thin-webfont.woff2">
-<link rel="alternate" href="https://ratuslot1-co.pages.dev/amp"> 
+<link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp"> 
 
 
 
@@ -55,7 +55,7 @@
 
 
 
-<link rel="amphtml" href="https://ratuslot1-co.pages.dev/amp" />
+<link rel="amphtml" href="https://amp-ratuslot1.pages.dev/amp" />
 
 
 <link rel="icon" type="image/x-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZX0bJzu_9CM1o122T_aNdxDMoxeXrrgt23AjrPWS1ykNzdMmtxCpUJit3kjJO8uHywcKqJ3KnCn5OPOgbD2HBNLVC5f9eU8jg8wB03zvaUeOUf8PZI13yPO8bbSs8jNJH3nS0ADcY7tXlXPVnsdNhnVKweeaQ8rY4rL7gK0RAiFUvVOMJwECEzNOLHcI/s32/icon-ratuslot.png">
@@ -330,7 +330,7 @@ var googleMapsConfig = {
       
 
       <li>
-        <a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp">
+        <a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp">
           <img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_white.svg">
           gift registry        </a>
       </li>
@@ -431,9 +431,9 @@ color:#000;
   </div>
   <div class="header_panel_info">
     <ul>
-      <li><a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZX0bJzu_9CM1o122T_aNdxDMoxeXrrgt23AjrPWS1ykNzdMmtxCpUJit3kjJO8uHywcKqJ3KnCn5OPOgbD2HBNLVC5f9eU8jg8wB03zvaUeOUf8PZI13yPO8bbSs8jNJH3nS0ADcY7tXlXPVnsdNhnVKweeaQ8rY4rL7gK0RAiFUvVOMJwECEzNOLHcI/s32/icon-ratuslot.png">LOGIN</a></li>
-      <li><a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZX0bJzu_9CM1o122T_aNdxDMoxeXrrgt23AjrPWS1ykNzdMmtxCpUJit3kjJO8uHywcKqJ3KnCn5OPOgbD2HBNLVC5f9eU8jg8wB03zvaUeOUf8PZI13yPO8bbSs8jNJH3nS0ADcY7tXlXPVnsdNhnVKweeaQ8rY4rL7gK0RAiFUvVOMJwECEzNOLHcI/s32/icon-ratuslot.png">DAFTAR</a></li>
-      <li><a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"> Contact Us</a></li>
+      <li><a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZX0bJzu_9CM1o122T_aNdxDMoxeXrrgt23AjrPWS1ykNzdMmtxCpUJit3kjJO8uHywcKqJ3KnCn5OPOgbD2HBNLVC5f9eU8jg8wB03zvaUeOUf8PZI13yPO8bbSs8jNJH3nS0ADcY7tXlXPVnsdNhnVKweeaQ8rY4rL7gK0RAiFUvVOMJwECEzNOLHcI/s32/icon-ratuslot.png">LOGIN</a></li>
+      <li><a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZX0bJzu_9CM1o122T_aNdxDMoxeXrrgt23AjrPWS1ykNzdMmtxCpUJit3kjJO8uHywcKqJ3KnCn5OPOgbD2HBNLVC5f9eU8jg8wB03zvaUeOUf8PZI13yPO8bbSs8jNJH3nS0ADcY7tXlXPVnsdNhnVKweeaQ8rY4rL7gK0RAiFUvVOMJwECEzNOLHcI/s32/icon-ratuslot.png">DAFTAR</a></li>
+      <li><a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"> Contact Us</a></li>
     </ul>
   </div>
 </div>
@@ -1744,7 +1744,7 @@ font-size:12px;
         <div class="account-label">
             <a href="/customer/account" class="account-link">Akun Saya</a>
         </div>
-        <button><a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp">Masuk</a></button>
+        <button><a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp">Masuk</a></button>
     </div>
 
 </div></div><div class="kanmo-custom-search-mc">
@@ -1861,7 +1861,7 @@ font-size:12px;
             <div class="dropdown switcher-dropdown" data-target="dropdown">
             <ul class="header links">
             <li class="link authorization-link loginRevamp" data-label="Atau">
-            <a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp">
+            <a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp">
                 Masuk / buat akun            </a>
         </li>
 
@@ -2066,7 +2066,7 @@ font-size:12px;
     </div>
 
 </div></div><div class="kc-cashback check">
-   <a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp" class="kc-points-lable">
+   <a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp" class="kc-points-lable">
       <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZX0bJzu_9CM1o122T_aNdxDMoxeXrrgt23AjrPWS1ykNzdMmtxCpUJit3kjJO8uHywcKqJ3KnCn5OPOgbD2HBNLVC5f9eU8jg8wB03zvaUeOUf8PZI13yPO8bbSs8jNJH3nS0ADcY7tXlXPVnsdNhnVKweeaQ8rY4rL7gK0RAiFUvVOMJwECEzNOLHcI/s32/icon-ratuslot.png" class="kcpoints-img" width="30px">
        <span>Earn <span class="price">1.000.000</span> - <span class="price">5.000.000</span> Bonus</span>
    </a>
@@ -2113,10 +2113,10 @@ font-size:12px;
                     </div>
                 </div>
                         <div class="actions">
-                <a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp"><button type="button" title="add to cart" class="action primary tocart" id="product-addtocart-button" style="background-color: #000001;">
+                <a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp"><button type="button" title="add to cart" class="action primary tocart" id="product-addtocart-button" style="background-color: #000001;">
                     <span>LOGIN</span></button></a>
                 
-                    <a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp" class="action towishlist"  data-action="add-to-wishlist"><span>DAFTAR</span></a>
+                    <a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp" class="action towishlist"  data-action="add-to-wishlist"><span>DAFTAR</span></a>
 <script type="text/x-magento-init">
     {
         "body": {
@@ -5086,8 +5086,8 @@ require(['jquery','Magento_Customer/js/customer-data'],
 .footer-mobile {display:block;}
 }
 </style>
-</div></div><div class="pagebuilder-column download-ourapps-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="IQTQM3Q"><h4 class="heading-download-apps-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">Login Otomatis Klik Gambar Dibawah</h4><div class="footer-apple-store-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp"><img width="200" height="60" loading="lazy" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZX0bJzu_9CM1o122T_aNdxDMoxeXrrgt23AjrPWS1ykNzdMmtxCpUJit3kjJO8uHywcKqJ3KnCn5OPOgbD2HBNLVC5f9eU8jg8wB03zvaUeOUf8PZI13yPO8bbSs8jNJH3nS0ADcY7tXlXPVnsdNhnVKweeaQ8rY4rL7gK0RAiFUvVOMJwECEzNOLHcI/s32/icon-ratuslot.png" alt="download app apple store">
-</a></div><div class="footer-google-play-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp"><img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/google-en.png" alt="download app google play"></a>
+</div></div><div class="pagebuilder-column download-ourapps-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="IQTQM3Q"><h4 class="heading-download-apps-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">Login Otomatis Klik Gambar Dibawah</h4><div class="footer-apple-store-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp"><img width="200" height="60" loading="lazy" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZX0bJzu_9CM1o122T_aNdxDMoxeXrrgt23AjrPWS1ykNzdMmtxCpUJit3kjJO8uHywcKqJ3KnCn5OPOgbD2HBNLVC5f9eU8jg8wB03zvaUeOUf8PZI13yPO8bbSs8jNJH3nS0ADcY7tXlXPVnsdNhnVKweeaQ8rY4rL7gK0RAiFUvVOMJwECEzNOLHcI/s32/icon-ratuslot.png" alt="download app apple store">
+</a></div><div class="footer-google-play-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp"><img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/google-en.png" alt="download app google play"></a>
 
 <style>
 @media (min-width:768px){
@@ -5163,7 +5163,7 @@ margin:0 26px 35px;
 
 <div id="giftreg-message-pdp" style="display: none;">
 
-          <a href="https://ratuslot1-co.pages.dev/amp">  <link rel="alternate" href="https://ratuslot1-co.pages.dev/amp" class="notlogingift">
+          <a href="https://amp-ratuslot1.pages.dev/amp">  <link rel="alternate" href="https://amp-ratuslot1.pages.dev/amp" class="notlogingift">
         
         DAFTAR
       </a>
@@ -5729,12 +5729,12 @@ margin:0 26px 35px;
         <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-3ALhhK3m2AmurQNf4n3hVquMB2JURvtQo6uW4kF61dWqAsQyLmsGI0iVpT_Bqk1kedU3qGYX86IAXu7VBL-__Jl5MMcaP8xbMQiy7aVI1KEeFb2XvrWfwEPwWPCZsywJ9QvOvT5uMOlSjf6SbXiWiYD6VfPTh4xvgopSFvZ067gtsh_4QwCXs0VlvBU/s300/ratuslot.gif" class="popupImg" alt="Promo RATUSLOT">
         
          <h3>🔥RATUSLOT: Platform Slots Online 24 Jam dengan Akses Login Cepat dan Praktis</h3>
-         <a href="https://ratuslot1-co.pages.dev/amp"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8FU1kXTyGyhvHiUHl_5-sznE9hXs0X3x-4PR6GxGkbvKDxYUDnGjesTsboiAAtaJHNC0Z8FE7g_hBj4lDKzI9U6RXwAv2v3orhCUlRe0GLacLAE85MAxTe1HBZ54G-ss-NVTJtwcI26-D6Da5i-_Uyd-87a_GJlKX1tZQ8SV316yjKAW4SQldKCLtsKk/s500/buZKz.md.png" class="popupImg" alt="Games RATUSLOT"></a>
+         <a href="https://amp-ratuslot1.pages.dev/amp"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8FU1kXTyGyhvHiUHl_5-sznE9hXs0X3x-4PR6GxGkbvKDxYUDnGjesTsboiAAtaJHNC0Z8FE7g_hBj4lDKzI9U6RXwAv2v3orhCUlRe0GLacLAE85MAxTe1HBZ54G-ss-NVTJtwcI26-D6Da5i-_Uyd-87a_GJlKX1tZQ8SV316yjKAW4SQldKCLtsKk/s500/buZKz.md.png" class="popupImg" alt="Games RATUSLOT"></a>
         <p>Daftar sekarang & nikmati promo menarik!</p>
         <!-- BUTTON -->
         <div class="popupBtnWrap">
-            <a href="https://ratuslot1-co.pages.dev/amp" class="popupBtn btnLogin">LOGIN</a>
-            <a href="https://ratuslot1-co.pages.dev/amp" class="popupBtn btnDaftar">DAFTAR</a>
+            <a href="https://amp-ratuslot1.pages.dev/amp" class="popupBtn btnLogin">LOGIN</a>
+            <a href="https://amp-ratuslot1.pages.dev/amp" class="popupBtn btnDaftar">DAFTAR</a>
         </div>
     
 
